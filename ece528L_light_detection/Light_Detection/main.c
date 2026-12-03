@@ -17,6 +17,16 @@
 
 #include "msp.h"
 #include <math.h>
+#include <stdint.h>
+
+#include "inc/Clock.h"
+#include "inc/CortexM.h"
+#include "inc/GPIO.h"
+#include "inc/EUSCI_A0_UART.h"
+#include "inc/Timer_A1_Interrupt.h"
+#include "inc/Motor.h"
+#include "inc/OPT3001.h"
+
 
 int main(void)
 {
