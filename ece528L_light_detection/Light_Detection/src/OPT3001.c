@@ -134,7 +134,7 @@ static void OPT3001_Write_Register(uint8_t register_address, uint16_t register_d
      register_data & 0xFF,
     };
 
-    EUSCI_B1_I2C_Send_Multiple_Bytes(register_address, buffer, sizeof(buffer));
+    EUSCI_B1_I2C_Send_Multiple_Bytes(OPT3001_ADDRESS, buffer, sizeof(buffer));
     Clock_Delay1us(10);
 
 }

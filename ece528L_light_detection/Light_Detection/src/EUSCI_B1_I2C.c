@@ -91,7 +91,7 @@ void EUSCI_B1_I2C_Send_A_Byte(uint8_t slave_address, uint8_t data)
 
     EUSCI_B1->CTLW0 |= 0x0004;
 
-    EUSCI_B1->IFG & ~0x0002;
+    EUSCI_B1->IFG &= ~0x0002;
 
 
 }
@@ -108,7 +108,7 @@ void EUSCI_B1_I2C_Send_Multiple_Bytes(uint8_t slave_address, uint8_t *data_buffe
     for(int i = 0 ; i< packet_length ; i++)
     {
 
-        while((EUSCI_B1->IFG & 0x0002) == 0 )
+        while((EUSCI_B1->IFG & 0x0002) == 0 );
 
             EUSCI_B1->TXBUF = data_buffer[i];
 
@@ -119,7 +119,7 @@ void EUSCI_B1_I2C_Send_Multiple_Bytes(uint8_t slave_address, uint8_t *data_buffe
 
     EUSCI_B1->CTLW0 |= 0x0004;
 
-    EUSCI_B1->IFG & ~0x0002;
+    EUSCI_B1->IFG &= ~0x0002;
 
 
 }
