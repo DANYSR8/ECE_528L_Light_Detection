@@ -120,7 +120,7 @@ int main(void)
 void Controller_1()
 {
 
-    const double LUX_MAX = 7000.0;
+    const double LUX_MAX = 50000.0;
     const double MAX_DUTY = 10500.0;
 
 
